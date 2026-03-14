@@ -1,11 +1,13 @@
-hype page for [sharehtml](https://github.com/jonesphillip/sharehtml) written using OpenCode, and MiniMax 2.5
+Hype page for [sharehtml](https://github.com/jonesphillip/sharehtml).
+
+Mar 14, 2026 (🥧 Day!)
 
 
-installation steps:
+Installation steps:
 
 ```
 $ brew install pnpm
-$ pnpm install 
+$ pnpm install
 $ pnpm run setup
 $ sharehtml config set-url https://sharehtml.btbytes.workers.dev
 $ sharehtml login
@@ -25,12 +27,18 @@ Shared: index
 
 Send the above URL to whoever.
 
-When they open the URL in the browser, they will be redirected to the "Cloudflare apps front page" asking them for their email.
+When they open the URL in the browser, they will be redirected to the "<https://your-cloudflare-org.Cloudflareapps.com> login page" asking them for their email.
 A Code will be sent to their email address. (I think you can restrict the email? I have to test this.)
-They enter the numerical code, and they will be let in. 
+They enter the numerical code, and they will be let in.
 
-On login, they will also be asked to set their name... because this app is also designed to be 'Collaboration app', where they can leave comemnts
-on the HTML page. Pretty neat. 
+On login, they will also be asked to set their name... because this app is also designed to be 'Collaboration app', where they can leave comemnts on the HTML page.
 
-I can see this being useful for even sharing dashboard / data-apps. 
+Pretty neat.
 
+I can see this being useful for even sharing dashboard / data-apps.
+
+
+---
+
+
+Index.html was written using OpenCode, and MiniMax 2.5. README - all on my own.
